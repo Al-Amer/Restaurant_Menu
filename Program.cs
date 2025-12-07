@@ -25,7 +25,9 @@ if (app.Environment.IsDevelopment())
 }
 
 app.MapGet("/", () => Results.Ok("Restaurant API"));
-app.MapGet("/info",()=> $"{greeting} \nThis application is called {aooName} \n  and is developed by {author}. \n Current time is: {app.Services.GetRequiredService<TimeService>().Now()}");
+app.MapGet("/info",()=> (
+    $"{greeting} \nThis application is called {aooName} \n  and is developed by {author} And AI . \n Current time is: {app.Services.GetRequiredService<TimeService>().Now()}"
+    ));
 
 
 
